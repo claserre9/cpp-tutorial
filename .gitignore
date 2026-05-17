@@ -1,0 +1,20 @@
+# Répertoires de build et de sortie
+build/
+bin/
+
+# Fichiers objets
+*.o
+
+# IDEs
+.idea/
+.vscode/
+
+# Documentation générée
+site/
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake

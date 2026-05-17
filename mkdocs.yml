@@ -1,0 +1,93 @@
+site_name: "Tutoriel C++ Complet"
+site_url: https://claserre9.github.io/cpp-tutorial/
+site_description: "Un tutoriel C++ complet en français, du débutant à l'expert — 24 chapitres couvrant le C++20 moderne."
+site_author: "claserre9"
+
+theme:
+  name: material
+  language: fr
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.highlight
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search:
+      lang: fr
+
+markdown_extensions:
+  - admonition
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.details
+  - pymdownx.inlinehilite
+  - attr_list
+  - def_list
+  - tables
+  - toc:
+      permalink: true
+
+nav:
+  - Accueil: index.md
+
+  - Cours:
+    - Niveau 1 — Débutant:
+      - "01 — Introduction": cours/01-introduction.md
+      - "02 — Variables, types et constantes": cours/02-variables-types-constantes.md
+      - "03 — Opérateurs": cours/03-operateurs.md
+      - "04 — Entrées-Sorties (cin/cout)": cours/04-entrees-sorties.md
+      - "05 — Conditions": cours/05-conditions.md
+      - "06 — Boucles": cours/06-boucles.md
+      - "07 — Fonctions": cours/07-fonctions.md
+      - "08 — Tableaux et chaînes": cours/08-tableaux-et-chaines.md
+    - Niveau 2 — Intermédiaire:
+      - "09 — Pointeurs et références": cours/09-pointeurs-et-references.md
+      - "10 — Classes et POO": cours/10-classes-et-poo.md
+      - "11 — Constructeurs et destructeurs": cours/11-constructeurs-et-destructeurs.md
+      - "12 — Héritage": cours/12-heritage.md
+      - "13 — Polymorphisme": cours/13-polymorphisme.md
+      - "14 — Templates": cours/14-templates.md
+      - "15 — STL — Conteneurs": cours/15-stl-conteneurs.md
+      - "16 — STL — Algorithmes": cours/16-stl-algorithmes.md
+    - Niveau 3 — Avancé:
+      - "17 — Exceptions": cours/17-exceptions.md
+      - "18 — Gestion mémoire et RAII": cours/18-gestion-memoire-raii.md
+      - "19 — Smart pointers": cours/19-smart-pointers.md
+      - "20 — Lambdas et foncteurs": cours/20-lambdas-et-foncteurs.md
+      - "21 — Programmation fonctionnelle": cours/21-programmation-fonctionnelle.md
+      - "22 — Move semantics": cours/22-move-semantics.md
+      - "23 — Concurrence": cours/23-concurrence.md
+      - "24 — Modules et compilation": cours/24-modules.md
+
+  - Exercices: exercices/index.md
+
+  - Solutions: solutions/index.md
+
+  - Annexes:
+    - "A — Référence STL": annexes/A_stl_reference.md
+    - "B — Compilation": annexes/B_compilation.md
+    - "C — Débogage": annexes/C_debogage.md
+    - "D — Bonnes pratiques": annexes/D_bonnes_pratiques.md
